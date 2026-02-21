@@ -1,0 +1,2 @@
+# Sedyfun
+newbie to coding
